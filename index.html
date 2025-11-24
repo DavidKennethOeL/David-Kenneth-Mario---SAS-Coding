@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Tebak Angka David Kenneth Mario/8B/7</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔢 Tebak Angka</h1>
+	<h2>David Kenneth Mario/8B/7</h2> <br>
+	<p>Halo semua...</p>
+        <p>Nih...<br>Aku sudah memilih angka rahasia antara 1 dan 100.<br>Coba kamu tebak angkanya berapa hayo...</p> <br>
+
+        <div class="guess-area">
+            <label for="guessInput">Masukkan tebakanmu:</label>
+            <input type="number" id="guessInput" min="1" max="100">
+            <button id="guessButton">Tebak</button>
+        </div>
+
+        <p class="message" id="message"></p>
+
+        <p class="history">
+            Tebakan sebelumnya: <span id="guesses"></span>
+        </p>
+
+        <button id="resetButton" style="display:none;">Mulai Game Baru</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
